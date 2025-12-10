@@ -5,6 +5,7 @@
  다만, 최근에는 LLM을 바닥부터 만드는 기술에 대한 진입장벽이 낮아지고 있어 회사별로 필요한 LLM을 바닥부터 각자 만들어 사용하게 될 가능성도 높아지고 있음.
 
 
+
 ## LLM을 만들 때는 
 
   1. 사전훈련(Pre training)으로 일반적인 언어 능력 학습 시킨 후,    ⬅️ 잘 쓰여진 문서 or 책
@@ -25,9 +26,12 @@ LLM의 기본 원리를 이해하기 위해 사전훈련(Pre training) 과정을
 
   **1. 훈련 데이터 준비 (가장 번거로운 작업..)**
   **2. 데이터 로더 정의 (위의 훈련 데이터를 뉴럴 네트워크에 분할해서 넣어주는 데이터 로더 정의 (PyTorch 사용)**
-  **3. 모델 정의 (LLM에서는 Self-Attention을 구현하는 Transformer 구조가 아주 효과적) **
+  **3. 모델 정의 (LLM에서는 Self-Attention을 구현하는 Transformer 아키텍처가 아주 효과적) **
   **4. 훈련**
   **5. 결과 확인**
+
+  * Transformer 아키텍처란: https://kks1177.tistory.com/226
+
 
 
 ## 1. 훈련 데이터 준비
@@ -35,11 +39,11 @@ LLM의 기본 원리를 이해하기 위해 사전훈련(Pre training) 과정을
 준비한 텍스트 파일을 읽어 들여서 정리한 후, 앞에 cleaned_가 붙은 파일명으로 정리
   ex) alice.txt → cleaned_alice.txt
 
-  - Kaggle 해리포터 책 - Harry Potter Books
-  - Kaggle 앨리스 책 - alice.txt
+  - Kaggle 데이터셋 해리포터 책 - Harry Potter Books
+  - Kaggle 데이터셋 앨리스 책 - alice.txt
   - 훈련 데이터는 배포 x, 직접 다운 or 준비
   - *kaggle: 구글의 세계 최대 Data Science 및 머신러닝 커뮤니티 및 경진대회 플랫폼
-
+  👉🏻 본인은 kaggle 데이터셋 - E-commerce Data 사용 (해당 데이터셋 선정 이유: 자율형 AI 에이전트를 위한 비즈니스 워크플로우 자동화 1) 2025년 가장 주목 받는 분야 중 하나 - 빠르게 변화하는 시장 흐름에 대한 이해, 2) 인적 개입 없이 운영 효율성 극대화 및 비용 절감 효과 기대
 
 
 ------------------------------
